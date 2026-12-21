@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Muse 市場觀測</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><header><div class="shell top"><a href="./" class="brand">Muse <span>市場觀測</span></a><a href="#reports">市場日報 ↓</a></div></header>
+<main class="shell"><section class="intro"><p class="label">MUSE / MARKET MONITOR</p><h1>市場觀測站</h1><p>追蹤鏈上異常，閱讀黃金、台股與美股日報。</p></section>
+<section aria-labelledby="scan-title" class="panel"><div class="head"><div><p class="label">ON-CHAIN</p><h2 id="scan-title">鏈上異常掃描</h2></div><button id="refresh" type="button">重新讀取</button></div>
+<p id="scan-status" role="status">正在載入掃描摘要…</p>
+<div class="metrics"><div><span>檢查池次</span><strong id="pools">—</strong></div><div><span>通過基本過濾</span><strong id="scored">—</strong></div><div><span>最高分</span><strong id="max">—</strong></div><div><span>警報候選（≥68）</span><strong id="candidates">—</strong></div></div>
+<p class="note">涵蓋 Solana、BSC、Base、Ethereum。網站每 15 分鐘嘗試同步本機掃描快照。</p></section>
+<section id="reports" aria-labelledby="reports-title" class="panel"><div class="head"><div><p class="label">MARKET BRIEF</p><h2 id="reports-title">市場日報</h2></div><a id="download" hidden download>下載 Markdown</a></div>
+<nav aria-label="選擇市場"><button data-market="gold" aria-pressed="true">黃金</button><button data-market="tw" aria-pressed="false">台股</button><button data-market="us" aria-pressed="false">美股</button></nav>
+<p id="report-status" role="status"></p><article id="report" aria-live="polite"></article></section>
+</main><footer class="shell">時間以台北為準。市場資料可能延遲，內容供研究參考。</footer></body></html>
